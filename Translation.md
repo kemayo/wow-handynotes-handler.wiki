@@ -72,7 +72,7 @@ Copy `locale/frFR.lua` as a starting point, rename it to your language code, and
 
 ## Notes and labels (an addon)
 
-Each addon can list its own text for you from inside the game. This needs a **development copy** of the addon, which is the repository itself placed in your `Interface/AddOns` folder. The downloaded release does not have this command.
+Each addon can list its own text for you from inside the game.
 
 1. Log in and type the addon's key command. The command is the addon name without `HandyNotes_`, in lower case, followed by `keys`. For `HandyNotes_MidnightTreasures`, type `/midnighttreasureskeys`.
 2. A window opens with the text already selected. Press **Ctrl+C** to copy it.
